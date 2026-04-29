@@ -6,7 +6,7 @@ This is a great demonstration of how AI can be used to digest unstructured, real
 
 ## Features
 *   **Live Data Fetching:** Pulls the top trending stories and comments directly from the public Hacker News Firebase API.
-*   **Anthropic Integration:** Uses the `anthropic` Python SDK to feed the comment data to `claude-3-5-sonnet-20241022`.
+*   **Anthropic Integration:** Uses the `anthropic` Python SDK to feed the comment data to `claude-sonnet-4-0`.
 *   **Prompt Engineering:** A custom prompt that asks Claude to categorize stories, summarize sentiment, and extract "The Hot Take" from the discussion.
 *   **Rich Rendering:** Uses IPython's display capabilities to beautifully render Claude's markdown output directly inside the notebook.
 
@@ -27,9 +27,6 @@ You need Python installed, and you will need an API key from Anthropic.
    ```
 
 ### Usage
-1. Open `0002_hacker_news_analyst.ipynb` in your preferred Jupyter environment (VS Code, JupyterLab, etc.).
+1. Open `hacker_news_analyst.ipynb` in your preferred Jupyter environment (VS Code, JupyterLab, etc.).
 2. Run all the cells sequentially.
 3. At the bottom, you'll see a beautifully formatted Markdown report that you can easily copy and share!
-
-## Tip
-You can modify the `limit=3` parameter inside the `get_top_hn_stories` function to pull 5 or 10 stories if you want a longer, more comprehensive report.
